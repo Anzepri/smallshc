@@ -1,0 +1,28 @@
+# Compiled executables
+/smallshc
+/phase2/file_io
+/phase2/process_creation
+*.o
+*.out
+
+# Generated test files
+/phase2/testfiles/*.dat
+/phase2/output.dat
+/output.dat
+/testfile.dat
+
+# Backup files
+/smallsh_backup.c
+/phase2/results_original/
+*.bak
+*~
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
