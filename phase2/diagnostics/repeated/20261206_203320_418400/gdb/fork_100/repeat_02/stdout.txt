@@ -1,0 +1,13 @@
+Breakpoint 1 at 0x1cec: file /home/anzepri/Documents/project/smallsh-project/phase2/process_creation.c, line 197.
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/usr/lib/x86_64-linux-gnu/libthread_db.so.1".
+
+Breakpoint 1, main (argc=3, argv=0x7ffdca259c68) at /home/anzepri/Documents/project/smallsh-project/phase2/process_creation.c:197
+197	    if (strcmp(argv[1], "fork") == 0) {
+CHECK memory_size=100 bytes=104857600 nonnull=1 first=1 second=1
+Process creation (fork + exec)
+Parent memory: 100 MiB
+Process creations: 100
+Total execution time: 565.052739 ms
+Average per process: 5.650527 ms
+[Inferior 1 (process 11647) exited normally]

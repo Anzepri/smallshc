@@ -1,0 +1,2 @@
+command,mean,stddev,median,user,system,min,max
+./phase2/file_io unbuffered 100,0.2173959902,0.01851376743495322,0.222531898,0.0019779,0.1009707,0.181910585,0.235951175

@@ -1,0 +1,4 @@
+Benchmark 1: ./phase2/process_creation fork 100
+  Time (mean ± σ):     501.3 ms ±  22.9 ms    [User: 205.9 ms, System: 293.8 ms]
+  Range (min … max):   485.1 ms … 561.0 ms    10 runs
+ 

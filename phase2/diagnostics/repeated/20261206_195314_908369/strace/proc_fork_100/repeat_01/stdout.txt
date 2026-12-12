@@ -1,0 +1,5 @@
+Process creation (fork + exec)
+Parent memory: 100 MiB
+Process creations: 100
+Total execution time: 577.687386 ms
+Average per process: 5.776874 ms

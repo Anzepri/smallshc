@@ -1,0 +1,4 @@
+Benchmark 1: ./phase2/file_io unbuffered 100
+  Time (mean ± σ):     136.3 ms ±   8.1 ms    [User: 2.9 ms, System: 94.9 ms]
+  Range (min … max):   123.4 ms … 148.3 ms    10 runs
+ 

@@ -1,0 +1,5 @@
+Process creation (vfork + exec)
+Parent memory: 100 MiB
+Process creations: 100
+Total execution time: 424.251222 ms
+Average per process: 4.242512 ms

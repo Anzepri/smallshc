@@ -1,0 +1,5 @@
+Process creation (posix_spawn)
+Parent memory: 100 MiB
+Process creations: 100
+Total execution time: 403.560071 ms
+Average per process: 4.035601 ms

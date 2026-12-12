@@ -1,0 +1,7 @@
+group,condition,metric,n,mean,sample_sd,median,min,max
+gdb,fork_100,bytes,3,104857600.0,0.0,104857600.0,104857600.0,104857600.0
+gdb,fork_100,check_pass,3,1.0,0.0,1.0,1.0,1.0
+gdb,fork_100,memory_0,3,1.0,0.0,1.0,1.0,1.0
+gdb,fork_100,memory_4096,3,1.0,0.0,1.0,1.0,1.0
+gdb,fork_100,memory_mib,3,100.0,0.0,100.0,100.0,100.0
+gdb,fork_100,nonnull,3,1.0,0.0,1.0,1.0,1.0

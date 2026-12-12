@@ -26,3 +26,10 @@ __pycache__/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Generated diagnostic workspaces and test data
+/phase2/diagnostics/**/workspace/
+/phase2/diagnostics/**/*.dat
+/phase2/diagnostics/**/file_io
+/phase2/diagnostics/**/process_creation
+/phase2/diagnostics/**/process_creation_debug

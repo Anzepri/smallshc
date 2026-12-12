@@ -1,0 +1,14 @@
+method,file,time_ms
+mmap,phase2/testfiles/test1MB.dat,235.728175
+mmap,phase2/testfiles/test1MB.dat,43.568162
+mmap,phase2/testfiles/test1MB.dat,44.990298
+mmap,phase2/testfiles/test1MB.dat,38.305680
+mmap,phase2/testfiles/test1MB.dat,35.400200
+mmap,phase2/testfiles/test1MB.dat,33.633531
+mmap,phase2/testfiles/test1MB.dat,43.594245
+mmap,phase2/testfiles/test1MB.dat,43.054644
+mmap,phase2/testfiles/test1MB.dat,38.230735
+mmap,phase2/testfiles/test1MB.dat,37.071716
+mmap,phase2/testfiles/test1MB.dat,38.611166
+mmap,phase2/testfiles/test1MB.dat,32.658166
+mmap,phase2/testfiles/test1MB.dat,33.880686

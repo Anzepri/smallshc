@@ -1,0 +1,3 @@
+Unbuffered I/O (read/write)
+File: phase2/testfiles/test1MB.dat
+Execution time: 4.927738 ms

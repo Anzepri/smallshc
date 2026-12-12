@@ -1,0 +1,6 @@
+57.90;msec;task-clock;57897508;100.00;;
+7;;context-switches;57897508;100.00;;
+0;;cpu-migrations;57897508;100.00;;
+4427;;page-faults;57897508;100.00;;
+4426;;minor-faults;57897508;100.00;;
+1;;major-faults;57897508;100.00;;

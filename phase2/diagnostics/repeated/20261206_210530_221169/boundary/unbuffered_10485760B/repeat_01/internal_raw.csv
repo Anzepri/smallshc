@@ -1,0 +1,14 @@
+method,file,time_ms
+unbuffered,phase2/testfiles/test1MB.dat,28.140290
+unbuffered,phase2/testfiles/test1MB.dat,4.761204
+unbuffered,phase2/testfiles/test1MB.dat,4.833812
+unbuffered,phase2/testfiles/test1MB.dat,4.033559
+unbuffered,phase2/testfiles/test1MB.dat,4.072058
+unbuffered,phase2/testfiles/test1MB.dat,4.706761
+unbuffered,phase2/testfiles/test1MB.dat,4.354921
+unbuffered,phase2/testfiles/test1MB.dat,4.488973
+unbuffered,phase2/testfiles/test1MB.dat,4.729643
+unbuffered,phase2/testfiles/test1MB.dat,4.531501
+unbuffered,phase2/testfiles/test1MB.dat,4.480414
+unbuffered,phase2/testfiles/test1MB.dat,4.504972
+unbuffered,phase2/testfiles/test1MB.dat,5.499261

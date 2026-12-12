@@ -1,0 +1,3 @@
+Memory-mapped I/O (mmap)
+File: phase2/testfiles/test1MB.dat
+Execution time: 3.522738 ms

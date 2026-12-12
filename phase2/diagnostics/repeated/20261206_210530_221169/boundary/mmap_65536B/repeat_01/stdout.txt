@@ -1,0 +1,4 @@
+Benchmark 1: ./phase2/file_io mmap 1
+  Time (mean ± σ):     989.2 µs ± 180.6 µs    [User: 237.3 µs, System: 675.3 µs]
+  Range (min … max):   738.9 µs … 1426.4 µs    10 runs
+ 

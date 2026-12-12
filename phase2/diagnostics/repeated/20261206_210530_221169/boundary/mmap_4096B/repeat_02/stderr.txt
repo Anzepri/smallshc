@@ -1,0 +1,2 @@
+ 
+  Warning: The first benchmarking run for this command was significantly slower than the rest (2.3 ms). This could be caused by (filesystem) caches that were not filled until after the first run. You are already using both the '--warmup' option as well as the '--prepare' option. Consider re-running the benchmark on a quiet system. Maybe it was a random outlier. Alternatively, consider increasing the warmup count.

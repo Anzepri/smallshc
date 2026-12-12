@@ -1,0 +1,52 @@
+           Files: 1
+     Directories: 0
+  Resident Pages: 25600/25600  100M/100M  100%
+         Elapsed: 0.000608 seconds
+           Files: 1
+     Directories: 0
+  Resident Pages: 25600/25600  100M/100M  100%
+         Elapsed: 0.00045 seconds
+           Files: 1
+     Directories: 0
+  Resident Pages: 25600/25600  100M/100M  100%
+         Elapsed: 0.00042 seconds
+           Files: 1
+     Directories: 0
+  Resident Pages: 25600/25600  100M/100M  100%
+         Elapsed: 0.000543 seconds
+           Files: 1
+     Directories: 0
+  Resident Pages: 25600/25600  100M/100M  100%
+         Elapsed: 0.000452 seconds
+           Files: 1
+     Directories: 0
+  Resident Pages: 25600/25600  100M/100M  100%
+         Elapsed: 0.001212 seconds
+           Files: 1
+     Directories: 0
+  Resident Pages: 25600/25600  100M/100M  100%
+         Elapsed: 0.00052 seconds
+           Files: 1
+     Directories: 0
+  Resident Pages: 25600/25600  100M/100M  100%
+         Elapsed: 0.000522 seconds
+           Files: 1
+     Directories: 0
+  Resident Pages: 25600/25600  100M/100M  100%
+         Elapsed: 0.000546 seconds
+           Files: 1
+     Directories: 0
+  Resident Pages: 25600/25600  100M/100M  100%
+         Elapsed: 0.000498 seconds
+           Files: 1
+     Directories: 0
+  Resident Pages: 25600/25600  100M/100M  100%
+         Elapsed: 0.000528 seconds
+           Files: 1
+     Directories: 0
+  Resident Pages: 25600/25600  100M/100M  100%
+         Elapsed: 0.0005 seconds
+           Files: 1
+     Directories: 0
+  Resident Pages: 25600/25600  100M/100M  100%
+         Elapsed: 0.000446 seconds

@@ -36,7 +36,6 @@ void checkbackground(void);
 void killjob(char **arg);
 pid_t shell_pgid;
 
-/* job info  */
 struct Job{
     pid_t pid;
     pid_t pgid;
@@ -50,8 +49,7 @@ struct Job jobs[MAX_JOBS];
 int job_count = 0;
 
 
-/* Read command line from user */
-int userin(char *prompt){
+int userin(char *prompt){ //read command line from user
     int count;
     tok = tokbuf;
 
@@ -66,7 +64,7 @@ int userin(char *prompt){
 }
 
 /* Check whether a character belongs in an argument */
-int inarg(char c){
+int inarg(char c){ //check whether a character belongs in an argument.
     if (c == ' ' || c == '\t' ||
         c == '&' || c == ';' ||
         c == '\n' || c == '\0')

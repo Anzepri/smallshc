@@ -1,0 +1,22 @@
+group,condition,repeat,exit_code,command
+strace,io_unbuffered_100,1,0,taskset -c 0 strace -qq -c ./phase2/file_io unbuffered 100
+strace,io_buffered_100,1,0,taskset -c 0 strace -qq -c ./phase2/file_io buffered 100
+strace,io_mmap_100,1,0,taskset -c 0 strace -qq -c ./phase2/file_io mmap 100
+strace,io_sendfile_100,1,0,taskset -c 0 strace -qq -c ./phase2/file_io sendfile 100
+strace,proc_fork_100,1,0,taskset -c 0 strace -qq -c -f ./phase2/process_creation fork 100
+strace,proc_vfork_100,1,0,taskset -c 0 strace -qq -c -f ./phase2/process_creation vfork 100
+strace,proc_spawn_100,1,0,taskset -c 0 strace -qq -c -f ./phase2/process_creation spawn 100
+strace,io_buffered_100,2,0,taskset -c 0 strace -qq -c ./phase2/file_io buffered 100
+strace,io_mmap_100,2,0,taskset -c 0 strace -qq -c ./phase2/file_io mmap 100
+strace,io_sendfile_100,2,0,taskset -c 0 strace -qq -c ./phase2/file_io sendfile 100
+strace,proc_fork_100,2,0,taskset -c 0 strace -qq -c -f ./phase2/process_creation fork 100
+strace,proc_vfork_100,2,0,taskset -c 0 strace -qq -c -f ./phase2/process_creation vfork 100
+strace,proc_spawn_100,2,0,taskset -c 0 strace -qq -c -f ./phase2/process_creation spawn 100
+strace,io_unbuffered_100,2,0,taskset -c 0 strace -qq -c ./phase2/file_io unbuffered 100
+strace,io_mmap_100,3,0,taskset -c 0 strace -qq -c ./phase2/file_io mmap 100
+strace,io_sendfile_100,3,0,taskset -c 0 strace -qq -c ./phase2/file_io sendfile 100
+strace,proc_fork_100,3,0,taskset -c 0 strace -qq -c -f ./phase2/process_creation fork 100
+strace,proc_vfork_100,3,0,taskset -c 0 strace -qq -c -f ./phase2/process_creation vfork 100
+strace,proc_spawn_100,3,0,taskset -c 0 strace -qq -c -f ./phase2/process_creation spawn 100
+strace,io_unbuffered_100,3,0,taskset -c 0 strace -qq -c ./phase2/file_io unbuffered 100
+strace,io_buffered_100,3,0,taskset -c 0 strace -qq -c ./phase2/file_io buffered 100

@@ -1,0 +1,6 @@
+rss_kib=10200
+minor_faults=62978
+major_faults=0
+voluntary_switches=201
+involuntary_switches=22
+wall_seconds=0.30

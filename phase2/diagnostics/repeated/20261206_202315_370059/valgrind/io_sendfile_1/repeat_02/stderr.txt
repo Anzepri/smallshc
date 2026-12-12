@@ -1,0 +1,16 @@
+==10578== Memcheck, a memory error detector
+==10578== Copyright (C) 2002-2026, and GNU GPL'd, by Julian Seward et al.
+==10578== Using Valgrind-3.27.1 and LibVEX; rerun with -h for copyright info
+==10578== Command: ./phase2/file_io sendfile 1
+==10578== 
+==10578== 
+==10578== FILE DESCRIPTORS: 3 open (3 inherited) at exit.
+==10578== 
+==10578== HEAP SUMMARY:
+==10578==     in use at exit: 0 bytes in 0 blocks
+==10578==   total heap usage: 1 allocs, 1 frees, 4,096 bytes allocated
+==10578== 
+==10578== All heap blocks were freed -- no leaks are possible
+==10578== 
+==10578== For lists of detected and suppressed errors, rerun with: -s
+==10578== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
