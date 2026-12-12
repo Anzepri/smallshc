@@ -88,37 +88,68 @@ git clone https://github.com/Anzepri/smallshc.git
 cd smallshc
 ```
 
-Run the setup and compilation scripts from the project directory:
+### Initial Setup
+
+Run the setup script:
 
 ```bash
-bash setup.sh
-bash build.sh
+sh setup.sh
 ```
 
-The additional diagnostic experiments require the following tools:
+The setup script performs the following operations:
 
-- Hyperfine
-- Python 3
-- strace
-- perf
-- GNU Time
-- Valgrind
-- GDB
-- taskset
-- stress-ng
-- mpstat
-- vmtouch
+- Installs the required packages for the original benchmarking experiments.
+- Creates the necessary project directories.
+- Generates randomly filled test files of 1, 10, and 100 MiB.
+- Preserves existing test files.
+- Verifies that each test file has the correct size.
 
-On Ubuntu, additional diagnostic packages can be installed using:
+### Compilation
+
+After completing the initial setup, run:
+
+```bash
+sh build.sh
+```
+
+The build script automatically compiles all three C programs using GCC.
+
+| Source file | Executable | C standard |
+|---|---|---|
+| smallsh.c | smallshc | GNU11 |
+| phase2/file_io.c | phase2/file_io | C11 |
+| phase2/process_creation.c | phase2/process_creation | C11 |
+
+The following compiler commands are used:
+
+```bash
+gcc -Wall -Wextra -std=gnu11 smallsh.c -o smallshc
+gcc -Wall -Wextra -std=c11 phase2/file_io.c -o phase2/file_io
+gcc -Wall -Wextra -std=c11 phase2/process_creation.c -o phase2/process_creation
+```
+
+No explicit compiler optimization flags were used during compilation.
+
+The build script also grants execution permissions to all shell scripts located in phase2/scripts/.
+
+Once compilation is completed, launch the enhanced UNIX shell:
+
+```bash
+./smallshc
+``
+### Additional Diagnostic Tools
+
+The additional diagnostic experiments require packages that are not installed by setup.sh.
 
 ```bash
 sudo apt update
-sudo apt install strace time valgrind gdb stress-ng sysstat vmtouch
+sudo apt install strace time valgrind gdb stress-ng sysstat vmtouch util-linux
 sudo apt install linux-tools-common linux-tools-generic
 ```
 
-The perf package must be compatible with the installed Linux kernel.
+The installed version of perf must be compatible with the Linux kernel.
 
+The additional diagnostic packages are only necessary when reproducing the diagnostic experiments. They are not required for running the enhanced UNIX shell or conducting the original benchmarking experiments.
 ## Running Phase 1
 
 Launch the enhanced UNIX shell:
